@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuldeep Captures | Photo & Video Editing</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #0b0b0b;
+            color: #eaeaea;
+            line-height: 1.7;
+        }
+
+        /* HERO SECTION */
+        header {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+            url("https://images.unsplash.com/photo-1492724441997-5dc865305da7") center/cover no-repeat;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-size: 3.2rem;
+            font-weight: 700;
+            color: #ffcc00;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin: 15px 0 30px;
+            color: #ddd;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            background: #ffcc00;
+            color: #000;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 30px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #fff;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: #ffcc00;
+        }
+
+        /* ABOUT */
+        .about-text {
+            max-width: 950px;
+            margin: auto;
+            text-align: center;
+            font-size: 1rem;
+            color: #cfcfcf;
+        }
+
+        /* PORTFOLIO */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .portfolio-item {
+            background: #141414;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .portfolio-item img {
+            width: 100%;
+            display: block;
+        }
+
+        .portfolio-item:hover {
+            transform: scale(1.05);
+        }
+
+        .portfolio-caption {
+            padding: 15px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #bbb;
+        }
+
+        /* CONTACT */
+        .contact {
+            background: #111;
+            text-align: center;
+        }
+
+        .contact p {
+            margin-bottom: 12px;
+            font-size: 1rem;
+        }
+
+        .contact a {
+            color: #ffcc00;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        footer {
+            background: #000;
+            padding: 15px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        @media(max-width:768px) {
+            header h1 {
+                font-size: 2.2rem;
+            }
+            section {
+                padding: 60px 6%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO -->
+    <header>
+        <div>
+            <h1>Kuldeep Captures</h1>
+            <p>"Capture the Moment with Kuldeep Captures"</p>
+            <a href="#portfolio" class="btn">View Portfolio</a>
+        </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <p class="about-text">
+            <strong>About Kuldeep Captures :</strong><br><br>
+            Kuldeep Captures was founded in 2022 with a clear focus on creating quality visual content.
+            We have completed 100+ projects and built strong relationships with clients who trust our work
+            and keep coming back.<br><br>
+
+            We specialize in photo editing and video editing, delivering clean, professional, and visually
+            appealing results. Along with editing, we also offer normal phone photography, proving that
+            great visuals come from skill, not just equipment.<br><br>
+
+            Owned and managed by <strong>Kuldeep S. Gill</strong>, Kuldeep Captures is driven by creativity,
+            consistency, and client satisfaction.
+        </p>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio">
+        <h2 class="section-title">Portfolio</h2>
+
+        <div class="portfolio-grid">
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e" alt="">
+                <div class="portfolio-caption">Photo Editing</div>
+            </div>
+
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="">
+                <div class="portfolio-caption">Portrait Retouch</div>
+            </div>
+
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1511765224389-37f0e77cf0eb" alt="">
+                <div class="portfolio-caption">Color Grading</div>
+            </div>
+
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce" alt="">
+                <div class="portfolio-caption">Phone Photography</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Contact</h2>
+        <p>📞 WhatsApp: <a href="https://wa.me/919118139133" target="_blank">+91 9118139133</a></p>
+        <p>📷 Instagram: <a href="https://www.instagram.com/kuldeep.captures" target="_blank">@kuldeep.captures</a></p>
+        <p>📧 Email: <a href="mailto:kuldeepcaptures@gmail.com">kuldeepcaptures@gmail.com</a></p>
+    </section>
+
+    <footer>
+        © 2026 Kuldeep Captures | All Rights Reserved
+    </footer>
+
+</body>
+</html>  
